@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My dashboard — GuideLocal</title>
+<meta name="description" content="Your bookings, favourite guides, messages and loyalty points.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+<header class="site"><div class="nav">
+<a class="logo" href="index.html"><span class="pin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="#f6efe3"/></svg></span><span>Guide<em>Local</em></span></a>
+<button class="icon-btn burger" id="burgerBtn" type="button" aria-label="Open menu">☰</button>
+<nav class="links" id="navLinks"><a href="guides.html" data-nav="guides">Guides</a><a href="tours.html" data-nav="tours">Tours</a><a href="become-guide.html" data-nav="become">Become a guide</a><a href="about.html" data-nav="about">About</a><a href="faq.html" data-nav="faq">FAQ</a><a href="contact.html" data-nav="contact">Contact</a>
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">☾</button>
+<span id="authArea" style="display:flex;gap:12px;align-items:center"></span>
+</nav></div></header>
+
+<section class="block"><div class="wrap" id="dashRoot"></div></section>
+
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><h3 style="color:#fdf8ec">GuideLocal</h3><p>Verified local guides across Bangladesh — heritage walks, food trails, tea gardens, mangrove canals and island days, booked in minutes.</p><p class="small">Promo <b>LOCAL10</b> saves 10% · <b>FIRSTTOUR15</b> saves 15% on a first tour.</p></div>
+<div><h4>Explore</h4><p><a href="guides.html">All guides</a><br><a href="tours.html">Tour experiences</a><br><a href="become-guide.html">Become a guide</a><br><a href="dashboard.html">My dashboard</a></p></div>
+<div><h4>Company</h4><p><a href="about.html">About us</a><br><a href="faq.html">FAQ</a><br><a href="contact.html">Contact</a><br><a href="login.html">Log in</a> · <a href="signup.html">Sign up</a></p></div>
+<div><h4>Travel letter</h4><p class="small">One thoughtful letter a month: new routes, seasonal festivals, guide stories.</p><form class="news" id="newsForm"><input id="newsEmail" type="email" aria-label="Email for newsletter"><button class="btn small" type="submit">Join</button></form><p class="small" style="margin-top:14px">Dhaka · Chattogram · Sylhet · Cox's Bazar<br>hello@guidelocal.example<br>+880 1700-000000</p></div>
+</div><hr style="border-color:rgba(255,255,255,.2);margin:26px 0"><p class="small">© 2026 GuideLocal. Guides are independent local experts; identity-verified and review-rated. Free cancellation up to 48 hours before every tour.</p></div></footer>
+<script src="app.js"></script>
+</body></html>
